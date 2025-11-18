@@ -1,0 +1,11 @@
+Estudos de git. Sessão 18/11
+Bootcamp: 
+DOCKER:
+Data Pipeline: 
+Pipeline serve como serviço de processamento de dados e gera mais dados. 
+Um bom exemplo é uma pipeline que contém diversos arquivos, os trata, limpa, e os devolve para outra pipeline 
+(que podem usar outro tipo de tratamento ou finalizar)
+Cada pipeline é independente da outra e elas não se comunicam diretamente. 
+Teste
+Teste
+ Testando commit
